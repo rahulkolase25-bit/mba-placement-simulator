@@ -1,9 +1,10 @@
 # PrepPilot — MBA Placement Simulation & Mock Interview Lab
 
-> **🚀 Quick Launch (Upfront Access — Private Repo)**  
-> - **App Entry File:** **[Open `index.html`](./index.html)** *(download to run interactively in browser)*  
-> - **One-Click Download:** **[Download ZIP (`main`)](https://github.com/rahulkolase25-bit/mba-placement-simulator/archive/refs/heads/main.zip)** → Unzip → double-click `index.html`  
-> - **Live Web URL:** *Disabled while repository is **private** on GitHub Free (enable GitHub Pages or deploy privately on Netlify/Cloudflare Pages to get a live clickable web URL).*
+> **🚀 Open Live Simulator (Upfront Access — Public)**  
+> **[Launch PrepPilot Live Website ↗](https://rahulkolase25-bit.github.io/mba-placement-simulator/)**  
+> - **Shareable Public URL:** `https://rahulkolase25-bit.github.io/mba-placement-simulator/` *(works directly in any browser — share with friends; progress stays private per browser in `localStorage`)*  
+> - **Offline Copy:** [Download ZIP (`main`)](https://github.com/rahulkolase25-bit/mba-placement-simulator/archive/refs/heads/main.zip) → Unzip → double-click `index.html`  
+> - **Source Entry File:** [`index.html`](./index.html)
 
 An interactive browser-based **MBA Campus Placement Simulator** that helps you prepare end-to-end for any target **company + job role**:
 
