@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepPilot — MBA Placement Simulator &amp; Mock Interview Lab</title>
+  <meta name="description" content="Interactive MBA campus placement simulation: target company & role setup, smart alumni contact links, branching scenarios, timed aptitude, GD war room, confidence trainer, role & culture-fit mock interviews, and live readiness dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Simulator modules">
+      <div class="sidebar-head">
+        <a href="#dashboard" class="brand" id="brand-home">
+          <span class="brand-icon">PP</span>
+          <div>
+            <strong>PrepPilot</strong>
+            <span>MBA Placement Simulator</span>
+          </div>
+        </a>
+        <button class="icon-btn mobile-close" id="sidebar-close" aria-label="Close menu">✕</button>
+      </div>
+
+      <div class="target-pill" id="sidebar-target">
+        <span>Active Target</span>
+        <strong id="sb-company">Select Company</strong>
+        <small id="sb-role">Set role in Setup</small>
+      </div>
+
+      <div class="readiness-mini">
+        <div class="rm-row"><span>Readiness Index</span><strong id="sb-readiness">0/100</strong></div>
+        <div class="progress-track"><div class="progress-fill" id="sb-bar"></div></div>
+      </div>
+
+      <nav class="nav-list" id="nav-list"></nav>
+
+      <div class="sidebar-footer">
+        <button class="btn-subtle full" id="reset-all-btn" type="button">Reset All Progress</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-btn" id="sidebar-open" aria-label="Open menu">☰</button>
+          <div>
+            <span class="topbar-kicker" id="topbar-kicker">MBA Career Lab</span>
+            <h1 class="topbar-title" id="topbar-title">Readiness Dashboard</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="score-chip" id="top-readiness-chip">Readiness: 0%</span>
+          <button class="icon-btn" id="theme-toggle" title="Toggle light/dark mode" aria-label="Toggle dark mode">🌙</button>
+        </div>
+      </header>
+
+      <main class="content-wrap" id="content-area"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Copied!</div>
+
+  <script src="./assets/data.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
